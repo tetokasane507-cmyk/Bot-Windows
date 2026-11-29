@@ -700,4 +700,465 @@ RESPONSES = {
             "Como siempre, esperando que pase algo interesante.",
             "Todo en orden. Qué hay de nuevo?",
             "Más estable que un killer con mala conexión.",
-            "Ac
+            "Como siempre, esperando que pase algo interesante.",
+            "Todo en orden. Qué hay de nuevo?",
+            "Acá, aguantando."
+        ],
+        "en": [
+            "Pretty good, surviving the server.",
+            "Doing fine. How about you?",
+            "Still functioning, which is something.",
+            "Can't complain. Not yet.",
+            "Waiting for something interesting to happen.",
+            "More stable than a laggy killer.",
+            "All good over here.",
+            "I'm doing alright."
+        ]
+    },
+
+    "thanks": {
+        "es": [
+            "De nada.",
+            "Tranqui.",
+            "No hay drama.",
+            "Para eso estamos.",
+            "Todo bien.",
+            "Un gusto.",
+            "No fue nada.",
+            "Cuando quieras."
+        ],
+        "en": [
+            "You're welcome.",
+            "No problem.",
+            "Anytime.",
+            "Glad to help.",
+            "All good.",
+            "Don't mention it.",
+            "No worries.",
+            "Happy to help."
+        ]
+    },
+
+    "bye": {
+        "es": [
+            "Nos vemos.",
+            "Dale, cuidate.",
+            "Hasta la próxima.",
+            "Que te vaya bien.",
+            "Nos cruzamos después.",
+            "Chau, no hagas desastre.",
+            "Suerte por ahí."
+        ],
+        "en": [
+            "See you.",
+            "Take care.",
+            "Catch you later.",
+            "Have a good one.",
+            "Until next time.",
+            "Bye, don't cause chaos.",
+            "Good luck out there."
+        ]
+    },
+
+    "forsaken": {
+        "es": [
+            "Forsaken es básicamente correr por tu vida y fingir que tenés un plan.",
+            "El verdadero enemigo de Forsaken es el lag.",
+            "Un segundo estás tranquilo y al siguiente estás viendo la pantalla de derrota.",
+            "Forsaken tiene una habilidad especial para arruinarte el día.",
+            "No confíes en nadie. Ni en tus propios reflejos.",
+            "La partida iba bien hasta que apareció el killer.",
+            "En Forsaken todos tienen un plan hasta que empieza la persecución.",
+            "Ese momento en que te escondés y el killer viene directo hacia vos.",
+            "La supervivencia es temporal. El sufrimiento es permanente.",
+            "Forsaken: donde cada esquina tiene una mala noticia.",
+            "El verdadero terror es que tu compañero no sepa reparar.",
+            "Hay partidas que se ganan y otras que se sobreviven."
+        ],
+        "en": [
+            "Forsaken is basically running for your life and pretending you have a plan.",
+            "The real enemy in Forsaken is lag.",
+            "One second you're chilling, the next you're watching the defeat screen.",
+            "Forsaken has a special talent for ruining your day.",
+            "Trust nobody. Not even your own reflexes.",
+            "The match was going well until the killer showed up.",
+            "Everyone has a plan until the chase starts.",
+            "That moment when you hide and the killer walks straight toward you.",
+            "Survival is temporary. The suffering is permanent.",
+            "Forsaken: every corner comes with bad news.",
+            "The real horror is when your teammate doesn't know how to repair.",
+            "Some matches are won. Others are simply survived."
+        ]
+    },
+
+    "roblox": {
+        "es": [
+            "Roblox tiene de todo. Hasta juegos que parecen hechos a las tres de la mañana.",
+            "Entrás por cinco minutos y terminás jugando dos horas.",
+            "Un día normal en Roblox nunca es realmente normal.",
+            "Hay juegos buenos y después están esas experiencias inexplicables.",
+            "Roblox siempre encuentra una forma de sorprender."
+        ],
+        "en": [
+            "Roblox has everything, including games that look made at 3 AM.",
+            "You join for five minutes and end up playing for two hours.",
+            "A normal day on Roblox is never really normal.",
+            "There are good games, and then there are those questionable experiences.",
+            "Roblox always finds a way to surprise you."
+        ]
+    },
+
+    "joke": {
+        "es": [
+            "Mi sentido del humor necesita una actualización.",
+            "Tengo un chiste, pero capaz es demasiado malo.",
+            "JAJA, eso estuvo bastante bueno.",
+            "No sé si reírme o preocuparme.",
+            "El servidor no estaba preparado para semejante comentario.",
+            "Eso merece un momento de silencio."
+        ],
+        "en": [
+            "My sense of humor needs an update.",
+            "I have a joke, but it might be terrible.",
+            "Okay, that was actually funny.",
+            "I don't know whether to laugh or worry.",
+            "The server wasn't ready for that comment.",
+            "That deserves a moment of silence."
+        ]
+    },
+
+    "bored": {
+        "es": [
+            "El aburrimiento está ganando otra vez.",
+            "Habría que inventar algún desastre para entretenerse.",
+            "Podrías jugar algo, pero seguro terminás tilt.",
+            "Momento perfecto para hacer absolutamente nada.",
+            "El servidor está más tranquilo que nunca."
+        ],
+        "en": [
+            "Boredom is winning again.",
+            "We need to invent some chaos for entertainment.",
+            "You could play something, but you'll probably get tilted.",
+            "Perfect time to do absolutely nothing.",
+            "The server is quieter than ever."
+        ]
+    },
+
+    "insult": {
+        "es": [
+            "Mucho ruido para tan pocos argumentos.",
+            "Cuando tengas un fact, avisame.",
+            "Te faltó el argumento, pero te sobró confianza.",
+            "Eso fue un insulto o estabas pensando en voz alta?",
+            "La seguridad con la que lo dijiste no lo hace verdad.",
+            "Podés intentarlo otra vez, capaz esta vez sale un argumento.",
+            "No confundas hablar fuerte con tener razón.",
+            "Te escuché. Ahora falta que tenga sentido.",
+            "Qué buen discurso. Lástima que no tenía contenido.",
+            "Si era para impresionar, todavía falta."
+        ],
+        "en": [
+            "A lot of noise for very few arguments.",
+            "Let me know when you have an actual fact.",
+            "You forgot the argument but kept the confidence.",
+            "Was that an insult or were you thinking out loud?",
+            "Confidence doesn't make it true.",
+            "Try again. Maybe an argument will show up this time.",
+            "Don't confuse being loud with being right.",
+            "I heard you. Now make it make sense.",
+            "Nice speech. Shame it had no point.",
+            "If that was supposed to impress me, keep trying."
+        ]
+    },
+
+    "who_are_you": {
+        "es": [
+            "Soy el bot del servidor. No soy una IA, todo lo que digo está programado.",
+            "Soy Bot Windows. Estoy acá para conversar y ayudar con los comandos.",
+            "Un bot hecho a mano, con respuestas programadas y bastante vocabulario."
+        ],
+        "en": [
+            "I'm the server bot. I'm not an AI; my responses are programmed.",
+            "I'm Bot Windows. I'm here to chat and help with commands.",
+            "A hand-coded bot with programmed responses and a lot of vocabulary."
+        ]
+    },
+
+    "help": {
+        "es": [
+            "Decime qué necesitás y veo qué puedo hacer.",
+            "Si es sobre acceso, podés usar /request.",
+            "Podés hablarme directamente mencionándome.",
+            "Estoy acá. Contame qué pasa."
+        ],
+        "en": [
+            "Tell me what you need and I'll see what I can do.",
+            "For access, you can use /request.",
+            "You can talk to me directly by mentioning me.",
+            "I'm here. Tell me what's going on."
+        ]
+    },
+
+    "fallback": {
+        "es": [
+            "Interesante. Contame un poco más.",
+            "No tengo una respuesta programada para eso todavía.",
+            "A ver, explicame mejor qué querés decir.",
+            "Puede ser. Qué más pasó?",
+            "No entendí del todo, pero te estoy leyendo.",
+            "Eso no estaba en mi lista de respuestas. Todavía.",
+            "Necesito un poco más de contexto.",
+            "Mmm. Desarrollá esa idea.",
+            "No tengo ese dato, pero podemos hablarlo.",
+            "Y después qué pasó?",
+            "Eso suena interesante.",
+            "No tengo una respuesta exacta para eso."
+        ],
+        "en": [
+            "Interesting. Tell me a little more.",
+            "I don't have a programmed response for that yet.",
+            "Can you explain what you mean?",
+            "Maybe. What happened next?",
+            "I don't fully understand, but I'm listening.",
+            "That wasn't in my response list. Yet.",
+            "I need a little more context.",
+            "Hmm. Explain that idea.",
+            "I don't have that information, but we can talk about it.",
+            "What happened after that?",
+            "That sounds interesting.",
+            "I don't have an exact answer for that."
+        ]
+    }
+}
+
+
+# =========================================================
+# TEXT PROCESSING
+# =========================================================
+
+def normalize(text):
+
+    text = text.lower().strip()
+
+    text = unicodedata.normalize("NFD", text)
+    text = "".join(
+        char for char in text
+        if unicodedata.category(char) != "Mn"
+    )
+
+    text = re.sub(r"[^\w\s¿?¡!]", " ", text)
+    text = re.sub(r"\s+", " ", text)
+
+    return text
+
+
+def choose_response(category, language, user_id, channel_id):
+
+    options = RESPONSES[category][language]
+    key = (user_id, channel_id, category)
+
+    previous = last_responses.get(key)
+
+    available = [
+        response for response in options
+        if response != previous
+    ]
+
+    if not available:
+        available = options
+
+    response = random.choice(available)
+    last_responses[key] = response
+
+    return response
+
+
+# =========================================================
+# MESSAGE CLASSIFICATION
+# =========================================================
+
+def classify_message(text, history):
+
+    text = normalize(text)
+
+    greetings = [
+        "hola", "buenas", "holaa", "holi", "hey",
+        "hello", "hi", "sup", "yo", "good morning",
+        "good evening", "good afternoon", "que onda"
+    ]
+
+    how_are_you = [
+        "como estas", "como andas", "todo bien",
+        "que tal estas", "how are you", "how are u",
+        "how r u", "how you doing", "u good"
+    ]
+
+    thanks = [
+        "gracias", "muchas gracias", "te agradezco",
+        "thanks", "thank you", "ty", "thx"
+    ]
+
+    bye = [
+        "chau", "adios", "nos vemos", "hasta luego",
+        "me voy", "bye", "goodbye", "see ya", "later"
+    ]
+
+    who_are_you = [
+        "quien sos", "quien eres", "que sos",
+        "what are you", "who are you", "are you ai",
+        "sos una ia", "eres una ia"
+    ]
+
+    help_words = [
+        "ayuda", "help", "necesito ayuda",
+        "que podes hacer", "what can you do",
+        "como funcionas"
+    ]
+
+    insult_words = [
+        "idiota", "estupido", "estupida", "inutil",
+        "tarado", "tarada", "boludo", "boluda",
+        "imbecil", "tonto", "tonta", "pendejo",
+        "no servis", "sos malo", "sos malisimo",
+        "dumb", "stupid", "idiot", "loser",
+        "useless", "shut up", "trash", "noob"
+    ]
+
+    if any(word in text for word in insult_words):
+        return "insult"
+
+    if any(word in text for word in who_are_you):
+        return "who_are_you"
+
+    if any(word in text for word in how_are_you):
+        return "how_are_you"
+
+    if any(word in text for word in greetings):
+        return "greeting"
+
+    if any(word in text for word in thanks):
+        return "thanks"
+
+    if any(word in text for word in bye):
+        return "bye"
+
+    if any(word in text for word in help_words):
+        return "help"
+
+    if any(word in text for word in [
+        "forsaken", "killer", "survivor", "survivors",
+        "slasher", "chase", "persecucion"
+    ]):
+        return "forsaken"
+
+    if "roblox" in text:
+        return "roblox"
+
+    if any(word in text for word in [
+        "jaja", "jajaja", "xd", "lol", "lmao",
+        "hahaha", "haha", "joke", "chiste"
+    ]):
+        return "joke"
+
+    if any(word in text for word in [
+        "aburrido", "aburrida", "me aburro",
+        "bored", "boring", "nothing to do"
+    ]):
+        return "bored"
+
+    if text in ["si", "sí", "yes", "yeah", "yep"]:
+        return "fallback"
+
+    if text in ["no", "nope", "nah"]:
+        return "fallback"
+
+    return "fallback"
+
+
+# =========================================================
+# CONVERSATION HANDLER
+# =========================================================
+
+@bot.event
+async def on_message(message):
+
+    if message.author.bot:
+        return
+
+    if not enabled:
+        await message.channel.send(
+            "The bot is currently disabled. Please try again later."
+        )
+        return
+
+    if bot.user is None:
+        return
+
+    language = channel_languages.get(message.channel.id)
+
+    if language not in ("es", "en"):
+        return
+
+    mentioned = bot.user in message.mentions
+    replied_to_bot = False
+
+    if message.reference and message.reference.message_id:
+        try:
+            reference = message.reference.resolved
+
+            if reference is None:
+                reference = await message.channel.fetch_message(
+                    message.reference.message_id
+                )
+
+            replied_to_bot = reference.author.id == bot.user.id
+
+        except (
+            discord.NotFound,
+            discord.Forbidden,
+            discord.HTTPException
+        ):
+            replied_to_bot = False
+
+    if not mentioned and not replied_to_bot:
+        return
+
+    text = message.content
+
+    text = re.sub(
+        rf"<@!?{bot.user.id}>",
+        "",
+        text
+    ).strip()
+
+    if not text:
+        text = "hola" if language == "es" else "hello"
+
+    history_key = (message.channel.id, message.author.id)
+
+    conversation_history[history_key].append(text)
+
+    category = classify_message(
+        text,
+        conversation_history[history_key]
+    )
+
+    response = choose_response(
+        category,
+        language,
+        message.author.id,
+        message.channel.id
+    )
+
+    await message.reply(
+        response,
+        mention_author=False
+    )
+
+
+# =========================================================
+# RUN
+# =========================================================
+
+load_data()
+bot.run(TOKEN)
